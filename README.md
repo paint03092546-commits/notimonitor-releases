@@ -1,2 +1,5 @@
-# notimonitor-releases
-NotiMonitor installer downloads (releases only)
+# NotiMonitor - ดาวน์โหลดโปรแกรม
+
+ที่นี่ใช้เก็บไฟล์ติดตั้งโปรแกรม NotiMonitor สำหรับ Windows เท่านั้น (ไม่มีซอร์สโค้ด)
+
+ดาวน์โหลดเวอร์ชันล่าสุดได้ที่หน้า Releases ทางขวามือ
